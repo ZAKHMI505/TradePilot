@@ -1,4 +1,5 @@
 [app]
+android.accept_sdk_license = True
 title = TradePilot
 package.name = tradepilot
 package.domain = org.cart3r
