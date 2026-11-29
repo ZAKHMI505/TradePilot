@@ -1,4 +1,6 @@
 [app]
+android.minapi = 24
+android.ndk_api = 24
 android.accept_sdk_license = True
 title = TradePilot
 package.name = tradepilot
@@ -11,7 +13,6 @@ orientation = portrait
 fullscreen = 0
 android.permissions =
 android.api = 35
-android.minapi = 23
 android.archs = arm64-v8a, armeabi-v7a
 android.allow_backup = False
 android.enable_androidx = True
